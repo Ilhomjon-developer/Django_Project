@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Add book</title>
+  </head>
+  <body>
+    <h1>kitob yaratish</h1>
+    <form method="POST">
+      {%csrf_token%}
+      <input placeholder="nomi" name=" title" type="text" /><br /><br />
+      <input placeholder="izoh" name=" desc" type="text" /><br /><br />
+      <input placeholder="narx" name=" price" type="int" /><br /><br />
+      <input placeholder="mualif" name=" author" type="text" /><br /><br />
+      <input placeholder="janr" name=" janr" type="text" /><br /><br />
+      <input placeholder="soni" name=" quantity" type="int" /><br /><br />
+      <button type="submit">Saqlash</button>
+    </form>
+  </body>
+</html>
